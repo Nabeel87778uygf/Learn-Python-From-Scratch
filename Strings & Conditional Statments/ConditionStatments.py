@@ -75,7 +75,7 @@ else:
     print("fourth is largest", d)
 
 
-# question 3
+# question 3 
 # x  = int (input ("enter number"))
 # if(x % 7 == 0):
 #     print("multiple of 7")
