@@ -70,5 +70,17 @@
 
 
 # Super Method 
+class Father:
+    def show(self):
+        print("This is parent class")
+
+class Son(Father):
+    def Display(self):
+        super().show()
+
+s1 = Son()
+s1.Display()       
+
+
 
 
